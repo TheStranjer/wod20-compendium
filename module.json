@@ -11,10 +11,10 @@
   },
   "authors": [
     {
-      "name": "SeaSaltSong",
-      "email": "SeaSaltSong@gmail.com",
-      "discord": "@SeaSaltSong",
-      "url": "https://github.com/SeaSaltSong"
+      "name": "NEETzsche",
+      "email": "neetzsche@tutanota.com",
+      "discord": "@NEETzsche",
+      "url": "https://github.com/TheStranjer"
     }
   ],
   "packs": [
@@ -124,8 +124,8 @@
       "system": "worldofdarkness"
     }
    ],
-   "url":"https://github.com/SeaSaltSong/wod20-compendium",
-   "manifest":"https://raw.githubusercontent.com/SeaSaltSong/wod20-compendium/main/module.json",
-   "download":"https://github.com/SeaSaltSong/wod20-compendium/releases/download/v1.0.3-HOTFIX/module.zip",
-   "bugs":"https://github.com/pcdoyle/wod20-compendium/issues"
+   "url":"https://github.com/TheStranjer/wod20-compendium",
+   "manifest":"https://raw.githubusercontent.com/TheStranjer/wod20-compendium/main/module.json",
+   "download":"https://github.com/TheStranjer/wod20-compendium/releases/download/v1.0.3-HOTFIX/module.zip",
+   "bugs":"https://github.com/TheStranjer/wod20-compendium/issues"
 }

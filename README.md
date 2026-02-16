@@ -2,7 +2,7 @@
 A Compendium for use with JohanFalt's [WoD 20 system](https://github.com/JohanFalt/Foundry_WoD20) for Foundry
 
 # Install
-manifest: https://raw.githubusercontent.com/SeaSaltSong/wod20-compendium/main/module.json
+manifest: https://raw.githubusercontent.com/TheStranjer/wod20-compendium/main/module.json
 
 # Hotfix Notes - VERY IMPORTANT
 Foundry 11 introduced native support for compendium folders. This broke my previous methods of exporting compendiums for distribution here. You will notice that all previous compendiums are not organized in folders, and instead have everything dumped into the root compendium.
@@ -10,7 +10,7 @@ Foundry 11 introduced native support for compendium folders. This broke my previ
 A simple, hot fox solution is as follows:
 
 1. Install [Mana's Compendium Importer](https://gitlab.com/mkahvi/fvtt-compendium-importer)
-2. Receive files from the [Hotfix Folder](https://github.com/SeaSaltSong/wod20-compendium/tree/main/Hotfix). (These can also be downloaded from the latest release)
+2. Receive files from the [Hotfix Folder](https://github.com/TheStranjer/wod20-compendium/tree/main/Hotfix). (These can also be downloaded from the latest release)
 3. Use Mana's Compnedium Importer to import the .json files for the available compendiums
 
 This will keep folder structure and allow ease of use. This solution is temporary until I figure out how to maintain folder structure with the module.
